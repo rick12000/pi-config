@@ -99,4 +99,6 @@ Web search, URL fetch, PDF extraction, YouTube and local video handling, and loc
 
 `pi install` and `pi remove` edit that array. Do not hand-edit it unless you also want Pi to reconcile `~/.pi/agent/npm/` on the next start.
 
-Related: [[setup|Git setup]] · [Pi package docs](https://pi.dev/docs/latest/packages)
+`pi update` updates the Pi CLI. `pi update --extensions` and the package half of `pi update --all` reinstall the sources in that array under `~/.pi/agent/npm/` and `~/.pi/agent/git/`. Neither command reads or writes `extensions/`. Local extensions, including the PDF reader, stay where they are. See [[read-pdf]].
+
+Related: [[read-pdf]] · [[setup|Git setup]] · [Pi package docs](https://pi.dev/docs/latest/packages)

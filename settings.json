@@ -8,7 +8,8 @@
     "defaultThinking": "off",
     "defaultSubagentContext": "fresh",
     "defaultSubagentOnlyExtensions": [
-      "C:/Users/ricca/.pi/agent/extensions/command-gate.ts"
+      "C:/Users/ricca/.pi/agent/extensions/command-gate.ts",
+      "C:/Users/ricca/.pi/agent/extensions/read-pdf/src/index.ts"
     ],
     "agentOverrides": {
       "scout": {
@@ -17,6 +18,7 @@
         "output": false,
         "tools": [
           "read",
+          "read_pdf",
           "grep",
           "find",
           "ls",

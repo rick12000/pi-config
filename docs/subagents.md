@@ -25,9 +25,9 @@ pi --exclude-tools subagents_enable
 
 1. Pi loads `npm:pi-subagents` from `settings.json`. `subagent` stays inactive until `subagents_enable`, unless Pi was started with `--exclude-tools subagents_enable`.
 2. The primary agent delegates with `agent: "scout"`, `context` set to `fresh`, and a scoped `task` mandate (paths, directories, or symbols plus one question).
-3. Scout uses read/search tools in a child session. The parent should use only the **`subagent` tool result** as scout output, not child tool traces.
+3. Scout uses read/search tools in a child session, including `read_pdf` for local PDFs. The parent should use only the **`subagent` tool result** as scout output, not child tool traces.
 4. Edits and user-facing answers stay on the primary session.
-5. `subagents.defaultSubagentOnlyExtensions` loads `extensions/command-gate.ts` into every child. Foreground children do not load other ambient extensions, so the gate has to be listed there. A child has no terminal of its own. An ask-list command waits, and the main session shows Enter to allow or `n` to reject. See [[command-gate]].
+5. `subagents.defaultSubagentOnlyExtensions` loads `extensions/command-gate.ts` and `extensions/read-pdf/src/index.ts` into every child. Foreground children do not load other ambient extensions, so both have to be listed there. A child has no terminal of its own. An ask-list command waits, and the main session shows Enter to allow or `n` to reject. See [[command-gate]] and [[read-pdf]].
 
 ## Local models
 
@@ -45,7 +45,8 @@ Tracked in this repo under `settings.json`, key `subagents`:
   "defaultThinking": "off",
   "defaultSubagentContext": "fresh",
   "defaultSubagentOnlyExtensions": [
-    "C:/Users/ricca/.pi/agent/extensions/command-gate.ts"
+    "C:/Users/ricca/.pi/agent/extensions/command-gate.ts",
+    "C:/Users/ricca/.pi/agent/extensions/read-pdf/src/index.ts"
   ],
   "agentOverrides": {
     "scout": {
@@ -54,6 +55,7 @@ Tracked in this repo under `settings.json`, key `subagents`:
       "output": false,
       "tools": [
         "read",
+        "read_pdf",
         "grep",
         "find",
         "ls",
@@ -72,9 +74,9 @@ In `agentOverrides`, `tools` must be a **JSON array of strings**, `"inherit"`, o
 | `defaultModel` | Piccolo large for every subagent that does not set its own model. |
 | `defaultThinking` | Reasoning off for every subagent that does not set thinking. |
 | `defaultSubagentContext` | Fresh child session when a launch omits `context`. |
-| `defaultSubagentOnlyExtensions` | Loads the command gate into every child that does not set its own list. |
+| `defaultSubagentOnlyExtensions` | Loads the command gate and the PDF reader into every child that does not set its own list. |
 | `scout.thinking` | Builtin scout sets thinking to low. This override keeps it off. |
-| `scout.tools` | Read-only recon. No `write` or `edit`. |
+| `scout.tools` | Read-only recon, including `read_pdf`. No `write` or `edit`. |
 | `scout.output` | No default `context.md` handoff file. |
 
 Restart Pi or `/reload` after editing.
@@ -83,4 +85,4 @@ Restart Pi or `/reload` after editing.
 
 `AGENTS.md` only says when to delegate scout (pre-plan recon, codebase questions, heavy read/search work) and that edits and the user-facing answer stay on the primary session. It does not mention `--exclude-tools`. Mounting `subagent` from the start is an operator choice at launch, described above. Fresh context, one-at-a-time local runs, and the command gate are handled by `settings.json` and extensions.
 
-Related: [[packages]] · [[command-gate]] · [[git/setup|Git setup]]
+Related: [[packages]] · [[command-gate]] · [[read-pdf]] · [[git/setup|Git setup]]
