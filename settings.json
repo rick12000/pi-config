@@ -2,7 +2,13 @@
   "lastChangelogVersion": "1.4.0",
   "theme": "modern-night",
   "modelThinkingLevels": {
-    "local-qwen/krillin-s-average": "medium"
+    "local-qwen/krillin-s-average": "medium",
+    "local-qwen/goten-small": "low",
+    "local-qwen/goten-average": "low",
+    "local-qwen/goten-large": "low",
+    "local-qwen/trunks-small": "low",
+    "local-qwen/trunks-average": "low",
+    "local-qwen/trunks-large": "low"
   },
   "subagents": {
     "defaultThinking": "off",
