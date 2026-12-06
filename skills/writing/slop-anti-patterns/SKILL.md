@@ -15,6 +15,17 @@ description: >-
 - Do not use inline bold for emphasis unless explicitly requested.
 - Do not use lists when one or two sentences would suffice.
 
+## Excessive fragmentation
+
+Avoid sequences of short sentences or fragments where subordinate clauses and conjunctions would express the relationships between propositions more coherently.
+
+- Avoid: "The population declined throughout the nineteenth century. Agricultural employment had fallen. Younger residents moved to industrial cities. Many of them never returned."
+  Prefer: "The population declined throughout the nineteenth century as agricultural employment fell and younger residents migrated to industrial cities, many of them permanently."
+- Avoid: "The server checks the cache. If a result exists, it returns it. If no result exists, it queries the database."
+  Prefer: "The server returns the cached result if available. Otherwise, it queries the database."
+- Avoid: "Deploy. Test. Ship. Done."
+  Prefer: "Deploy, test and ship."
+
 ## Manufactured hooks and resolutions
 
 Avoid two-part constructions where the first part creates a rhetorical pivot, suspense or expectation of insight, and the second part delivers the substantive information.
@@ -27,6 +38,15 @@ Avoid two-part constructions where the first part creates a rhetorical pivot, su
   Prefer: "The planning application was delayed because it lacked the required environmental assessment."
 - Avoid: "And the result? Household energy consumption fell by 12% over the following year."
   Prefer: "Household energy consumption fell by 12% over the following year."
+
+## Synonymous restatement and redundant elaboration
+
+Avoid enumerations of semantically overlapping concepts and supplementary clauses that present a restatement of the preceding proposition as additional information or a consequence.
+
+- Avoid: "The negotiations were conducted privately, behind closed doors and away from public scrutiny."
+  Prefer: "The negotiations were conducted privately."
+- Avoid: "The configuration is stored centrally, ensuring that all settings are maintained in a single location."
+  Prefer: "The configuration stores settings in a single location."
 
 ## Manufactured juxtaposition
 
@@ -41,30 +61,10 @@ Avoid constructing oppositions or comparisons to emphasise a proposition when th
 
 Avoid sentences that announce an explanation, discussion or analytical operation immediately before performing it.
 
-- Avoid: "To understand why the deployment failed, we first need to examine the configuration. Another process already occupied the application's configured port 8080."
-  Prefer: "The deployment failed because another process already occupied the application's configured port 8080."
+- Avoid: "To understand why the deployment failed, we first need to examine the configuration. Another process already occupied the application's configured port."
+  Prefer: "The deployment failed because another process already occupied the application's configured port."
 - Avoid: "To understand why the reform was unpopular among landowners, we need to examine its provisions for tenant farmers. The reform granted tenants the right to purchase the land they cultivated."
   Prefer: "The reform was unpopular among landowners because it granted tenants the right to purchase the land they cultivated."
-
-## Excessive fragmentation
-
-Avoid sequences of short sentences or fragments where subordinate clauses and conjunctions would express the relationships between propositions more coherently.
-
-- Avoid: "The population declined throughout the nineteenth century. Agricultural employment had fallen. Younger residents moved to industrial cities. Many of them never returned."
-  Prefer: "The population declined throughout the nineteenth century as agricultural employment fell and younger residents migrated to industrial cities, many of them permanently."
-- Avoid: "The server checks the cache. If a result exists, it returns it. If no result exists, it queries the database."
-  Prefer: "The server returns the cached result if available. Otherwise, it queries the database."
-- Avoid: "Deploy. Test. Ship. Done."
-  Prefer: "Deploy, test and ship."
-
-## Synonymous restatement and redundant elaboration
-
-Avoid enumerations of semantically overlapping concepts and supplementary clauses that present a restatement of the preceding proposition as additional information or a consequence.
-
-- Avoid: "The negotiations were conducted privately, behind closed doors and away from public scrutiny."
-  Prefer: "The negotiations were conducted privately."
-- Avoid: "The configuration is stored centrally, ensuring that all settings are maintained in a single location."
-  Prefer: "The configuration stores settings in a single location."
 
 ## Performative relevance marking
 
