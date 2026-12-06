@@ -4,7 +4,9 @@
   "modelThinkingLevels": {
     "local-qwen/krillin-s-average": "medium",
     "local-qwen/goten-small": "low",
+    "local-qwen/goten-vision-small": "low",
     "local-qwen/goten-average": "low",
+    "local-qwen/goten-vision-average": "low",
     "local-qwen/goten-large": "low",
     "local-qwen/trunks-small": "low",
     "local-qwen/trunks-average": "low",
