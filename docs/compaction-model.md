@@ -7,7 +7,7 @@ tags:
 
 # Compaction model
 
-`extensions/compaction-model.ts` routes `/compact`, automatic threshold compaction, and context overflow recovery to **`local-qwen/videl-average`**, with thinking off. The conversation model stays selected. Pi discovers this file automatically; no npm install, build, or package entry is needed.
+`extensions/compaction-model.ts` routes `/compact`, automatic threshold compaction, and context overflow recovery to **`local-qwen/gotenks-large`**, with thinking off. The conversation model stays selected. Pi discovers this file automatically; no npm install, build, or package entry is needed.
 
 Restart Pi or run `/reload` after adding or editing the extension. The configuration is read on each compaction, so changing its model does not require a reload. Foreground scouts load only the extensions listed in `subagents.defaultSubagentOnlyExtensions`; this extension is currently for the main session. See [[subagents]].
 
@@ -17,7 +17,7 @@ The global `~/.pi/agent/settings.json` contains:
 
 ```json
 "compactionModel": {
-  "model": "local-qwen/videl-average"
+  "model": "local-qwen/gotenks-large"
 }
 ```
 

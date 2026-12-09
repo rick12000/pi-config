@@ -10,7 +10,10 @@
     "local-qwen/goten-large": "low",
     "local-qwen/trunks-small": "low",
     "local-qwen/trunks-average": "low",
-    "local-qwen/trunks-large": "low"
+    "local-qwen/trunks-large": "low",
+    "local-qwen/gotenks-small": "low",
+    "local-qwen/gotenks-average": "low",
+    "local-qwen/gotenks-large": "low"
   },
   "subagents": {
     "defaultThinking": "off",
@@ -56,9 +59,9 @@
     "showImages": true
   },
   "defaultProvider": "local-qwen",
-  "defaultModel": "piccolo-average",
+  "defaultModel": "gotenks-average",
   "compactionModel": {
-    "model": "local-qwen/videl-average"
+    "model": "local-qwen/gotenks-large"
   },
   "hideThinkingBlock": false
 }
