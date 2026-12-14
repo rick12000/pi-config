@@ -12,8 +12,11 @@
     "local-qwen/trunks-average": "low",
     "local-qwen/trunks-large": "low",
     "local-qwen/gotenks-small": "low",
+    "local-qwen/gotenks-vision-small": "low",
     "local-qwen/gotenks-average": "low",
-    "local-qwen/gotenks-large": "low"
+    "local-qwen/gotenks-vision-average": "low",
+    "local-qwen/gotenks-large": "low",
+    "local-qwen/gotenks-vision-large": "low"
   },
   "subagents": {
     "defaultThinking": "off",
