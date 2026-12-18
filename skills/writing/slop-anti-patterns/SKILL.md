@@ -11,7 +11,9 @@ description: >-
 
 ## Punctuation and formatting
 
-- Do not use em dashes or semicolons in prose.
+- Do not use em dashes in prose unless the user explicitly allows them.
+- Do not use semicolons in prose unless the user explicitly allows them.
+- Do not use colons in prose unless the user explicitly allows them, or unless the colon introduces a subsequent list of bullet points, a table, a figure, or another asset.
 - Do not use inline bold for emphasis unless explicitly requested.
 - Do not use lists when one or two sentences would suffice.
 
