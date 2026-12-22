@@ -62,7 +62,7 @@
     "showImages": true
   },
   "defaultProvider": "local-qwen",
-  "defaultModel": "gotenks-average",
+  "defaultModel": "gotenks-large",
   "compactionModel": {
     "model": "local-qwen/gotenks-large"
   },
