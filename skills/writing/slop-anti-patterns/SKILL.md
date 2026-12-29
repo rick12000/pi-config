@@ -3,7 +3,7 @@ name: slop-anti-patterns
 description: >-
   Remove semantic redundancy, empty framing and artificial rhetoric from
   prose. Apply to explanations, documentation, technical writing, reports,
-  notes and user chat summaries. Pair with general-style for structure.
+  notes and user chat summaries.
   Do not apply to reasoning, internal summaries or code.
 ---
 
