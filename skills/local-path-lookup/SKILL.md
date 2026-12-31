@@ -24,5 +24,5 @@ Static lookup for this Windows machine. Do not re-search; use these paths direct
 
 - Source of truth: `C:\Users\ricca\.pi\agent\skills` (pi directory).
 - `C:\Users\ricca\.agents\skills` is a copy for Agent Skills–compatible agents (VS Code, Cursor, Codex).
-- Only skills are synced — not plugins or other pi-specific setups.
-- To sync, copy skills from the pi skills directory into the global agent skills directory (e.g. `robocopy "C:\Users\ricca\.pi\agent\skills" "C:\Users\ricca\.agents\skills" /E`), at regular intervals.
+- Only skills are synced — not plugins or other pi-specific setups. Exclude local tool caches such as code-graphing-skill's `.diagram-tools` (gitignored, ~500MB, self-installing on first use).
+- To sync, copy skills from the pi skills directory into the global agent skills directory (e.g. `robocopy "C:\Users\ricca\.pi\agent\skills" "C:\Users\ricca\.agents\skills" /E /XD ".diagram-tools"`), at regular intervals. Robocopy exit codes 0–7 are success; 8 and above are failures.
